@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Micro:bit – Controllo Bluetooth</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 12px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #007bff;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:active {
+      background: #0056b3;
+    }
+
+    .box {
+      background: white;
+      border-radius: 10px;
+      padding: 10px;
+      margin: 8px auto;
+      max-width: 200px;
+      box-shadow: 0 0 6px rgba(0,0,0,0.1);
+    }
+
+    .value {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    #status {
+      color: green;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🎮 Micro:bit – Gioco dell’equilibrio</h1>
+
+  <button onclick="connectMicrobit()">🔵 Connetti Micro:bit</button>
+  <p id="status">Non connesso</p>
+
+  <div class="box">
+    <p>X: <span class="value" id="x">0</span></p>
+    <p>Y: <span class="value" id="y">0</span></p>
+    <p>Z: <span class="value" id="z">0</span></p>
+  </div>
+
+  <div class="box">
+    <p>⏱️ Tempo in equilibrio</p>
+    <p class="value"><span id="timer">0</span> s</p>
+  </div>
+
+  <div class="box">
+    <p>🎯 Movimento</p>
+    <p class="value" id="movement">Fermo</p>
+    <p>⏱️ Tempo movimento</p>
+    <p class="value"><span id="moveTime">0</span> s</p>
+  </div>
+
+  <button onclick="sendHeart()">❤️ Mostra Cuore</button>
+
+  <!-- Collega il file JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
